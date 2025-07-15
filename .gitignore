@@ -1,0 +1,10 @@
+.venv/
+.prompt-check/
+__pycache__/
+*.egg-info/
+*.pyc
+.env
+.env.*
+!.env.example
+dist/
+build/

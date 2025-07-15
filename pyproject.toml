@@ -1,0 +1,26 @@
+[project]
+name = "prompt-regression-harness"
+version = "0.1.0"
+description = "Prompt regression test harness — pytest for prompt engineering."
+readme = "README.txt"
+authors = [
+    { name = "Sam Chalmers", email = "samchalmers@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.28.1",
+    "jsonschema>=4.26.0",
+    "pyyaml>=6.0.3",
+    "rich>=15.0.0",
+    "typer>=0.24.1",
+]
+
+[project.scripts]
+prompt-check = "prompt_check.cli:main"
+
+[tool.uv.build-backend]
+module-name = "prompt_check"
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"

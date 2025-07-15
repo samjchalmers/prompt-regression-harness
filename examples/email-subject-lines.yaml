@@ -1,0 +1,17 @@
+suite: email-subject-lines
+model: gpt-4o-mini
+prompts:
+  - id: subject-urgency
+    prompt: "Write a subject line for a flash sale ending tonight. Product: running shoes. Tone: urgent but not spammy."
+    assertions:
+      - max_length: 60
+      - contains_any: ["tonight", "last chance", "ends", "hours"]
+      - not_contains: ["!!!!", "FREE", "ACT NOW"]
+    tags: [email, urgency]
+
+  - id: subject-curiosity
+    prompt: "Write a subject line that creates curiosity about a new product launch. Product: AI writing assistant."
+    assertions:
+      - max_length: 60
+      - min_length: 20
+    tags: [email, curiosity]

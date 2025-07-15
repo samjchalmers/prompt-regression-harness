@@ -1,0 +1,10 @@
+[prompt_check]
+api_base_url = "https://api.openai.com/v1"
+api_key_env = "OPENAI_API_KEY"
+default_model = "gpt-4o-mini"
+concurrency = 3
+similarity_threshold = 0.7
+database_path = ".prompt-check/runs.db"
+price_per_1k_input = 0.00015
+price_per_1k_output = 0.0006
+request_timeout = 60.0
